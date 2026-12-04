@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadrack Mutunga | Full Stack Developer & AI Specialist</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5.0.8/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.19/index.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+    <div class="loading-screen" id="loadingScreen"><div class="loading-content"><div class="loading-logo">SM</div><div class="loading-spinner"></div></div></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">SM</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="active">Home</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li>
+                <li><a href="#performance">Performance</a></li><li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <section class="hero" id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-photo-container fade-in">
+                <div class="hero-photo-frame">
+                    <img src="shadrack.jpg" alt="Shadrack Mutunga" onerror="this.outerHTML='<div class=\'hero-photo-placeholder\'>SM</div>'">
+                </div>
+            </div>
+            <p class="hero-greeting fade-in">Hello, I am</p>
+            <h1 class="hero-name fade-in">Shadrack Mutunga</h1>
+            
+            <div class="hero-typing fade-in">
+                <div class="headline-track">
+                    <span class="headline-item">Business Development Professional</span>
+                    <span class="headline-item">Full Stack Developer</span>
+                    <span class="headline-item">AI Data Specialist</span>
+                    <span class="headline-item">Educator</span>
+                    <span class="headline-item">Graphic Designer</span>
+                    <span class="headline-item">Data Analysis and M&E</span>
+                    <span class="headline-item">Digital Marketing and International Client Acquisition</span>
+                    <!-- Duplicate set for seamless looping -->
+                    <span class="headline-item">Business Development Professional</span>
+                    <span class="headline-item">Full Stack Developer</span>
+                    <span class="headline-item">AI Data Specialist</span>
+                    <span class="headline-item">Educator</span>
+                    <span class="headline-item">Graphic Designer</span>
+                    <span class="headline-item">Data Analysis and M&E</span>
+                    <span class="headline-item">Digital Marketing and International Client Acquisition</span>
+                </div>
+            </div>
+
+            <p class="hero-tagline fade-in">Building scalable applications with Next.js, Node.js and AI on the cloud (Azure AZ-900 certified). Previously drove growth across African markets with 54+ international clients, so I know how to turn a customer's problem into a working product.</p>
+            <div class="hero-buttons fade-in">
+                <a href="https://drive.google.com/file/d/1pxBgS0X5sxSlJpkERpSoeuJP01S-glnQ/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fas fa-download"></i> Download CV</a>
+                <a href="#contact" class="btn btn-secondary"><i class="fas fa-envelope"></i> Contact Me</a>
+            </div>
+            <div class="hero-socials fade-in">
+                <a href="https://linkedin.com/in/shadrack-mutunga-a85988354" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:mutungashadrack0909@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/254115729730" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator"><a href="#about"><i class="fas fa-chevron-down"></i></a></div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="section-header fade-in"><p class="section-label">Get to Know Me</p><h2 class="section-title">About Me</h2><div class="section-line"></div></div>
+        <p class="about-text fade-in">AI Data Annotation Specialist and Full Stack Developer completing software engineering training at PLP Academy (scholarship recipient), building with Next.js, Node.js, PostgreSQL and Prisma. Previously spent a year in international business development, working directly with 54+ clients across four countries. I combine technical expertise with commercial insight, knowing exactly how to turn a customer's problem into a working, data-driven product.</p>
+        <div class="achievements-grid">
+            <div class="achievement-card fade-in"><div class="achievement-icon"><i class="fas fa-users"></i></div><div class="achievement-number" data-target="54" data-suffix="+">0</div><div class="achievement-label">International Clients Onboarded</div></div>
+            <div class="achievement-card fade-in"><div class="achievement-icon"><i class="fas fa-dollar-sign"></i></div><div class="achievement-number" data-target="30" data-prefix="$" data-suffix="K+">0</div><div class="achievement-label">Revenue Generated</div></div>
+            <div class="achievement-card fade-in"><div class="achievement-icon"><i class="fas fa-globe-africa"></i></div><div class="achievement-number" data-target="4">0</div><div class="achievement-label">Countries - Zero Postponements</div></div>
+            <div class="achievement-card fade-in"><div class="achievement-icon"><i class="fas fa-database"></i></div><div class="achievement-number" data-target="5000" data-suffix="+">0</div><div class="achievement-label">Records Managed</div></div>
+        </div>
+        <div class="about-cta fade-in"><a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Get In Touch</a></div>
+    </section>
+
+    <div class="experience-bg" id="experience">
+        <section class="section" style="padding-top:0;padding-bottom:0;">
+            <div class="section-header fade-in"><p class="section-label">My Journey</p><h2 class="section-title">Work Experience</h2><div class="section-line"></div></div>
+            <div class="timeline">
+                <div class="timeline-item fade-in"><div class="timeline-dot"></div><div class="timeline-card">
+                    <span class="timeline-date">2025 - Present</span><span class="timeline-type">Remote</span>
+                    <h3 class="timeline-role">3D Data Annotator (Independent Contractor)</h3>
+                    <p class="timeline-company">Avala Platform</p>
+                    <ul class="timeline-list">
+                        <li>Annotate 3D point cloud datasets to support machine learning and AI model training.</li>
+                        <li>Review and correct annotation outputs to ensure geometric accuracy and label consistency.</li>
+                        <li>Handle large volumes of spatial data tasks while maintaining high throughput and quality standards.</li>
+                        <li>Apply project-specific guidelines to ensure datasets meet client and model requirements.</li>
+                    </ul>
+                </div></div>
+
+                <div class="timeline-item fade-in"><div class="timeline-dot"></div><div class="timeline-card">
+                    <span class="timeline-date">06/2024 - 11/2024</span><span class="timeline-type">Part-time, Remote</span>
+                    <h3 class="timeline-role">Virtual Business Development Officer</h3>
+                    <p class="timeline-company">Cheror Lagat and Associates</p>
+                    <ul class="timeline-list">
+                        <li>Wrote video scripts and designed marketing assets, turning the firm's services into clear customer-facing content.</li>
+                        <li>Drafted the firm's first book for its new Money Management Academy department.</li>
+                        <li>Advised leadership on revenue growth and proposed expansion into other African markets.</li>
+                    </ul>
+                </div></div>
+
+                <div class="timeline-item fade-in"><div class="timeline-dot"></div><div class="timeline-card">
+                    <span class="timeline-date">06/2025 - 04/2026</span><span class="timeline-type">Full-time</span>
+                    <h3 class="timeline-role">Business Development Officer</h3>
+                    <p class="timeline-company">Vantage Africa School of Leadership, International Department</p>
+                    <ul class="timeline-list">
+                        <li>Delivered 4 international training programs across Liberia, Rwanda, Namibia and Ethiopia within 7 months.</li>
+                        <li>Met and exceeded participant targets in all cohorts (12, 10, 22 and 10 vs. a target of 10 per cohort).</li>
+                        <li>Generated $30,000+ in training revenue through direct client acquisition and conversion.</li>
+                        <li>Achieved 100% execution rate; all programs delivered on schedule with zero postponements.</li>
+                        <li>Managed end-to-end program coordination including outreach, follow-ups, onboarding and client engagement.</li>
+                        <li>Coordinated departmental workflow within the International team and supported cross-functional initiatives.</li>
+                        <li>Built and maintained client and stakeholder relationships contributing to repeat business opportunities.</li>
+                        <li>Developed and presented proposals and performance reports supporting decision-making and program growth.</li>
+                        <li>Created marketing materials including flyers and promotional videos enhancing brand visibility.</li>
+                        <li>Managed content publishing on YouTube and the organization website.</li>
+                    </ul>
+                </div></div>
+
+                <div class="timeline-item fade-in"><div class="timeline-dot"></div><div class="timeline-card">
+                    <span class="timeline-date">02/2025 - 10/2025</span><span class="timeline-type">Part-time, Remote</span>
+                    <h3 class="timeline-role">Business Development & Operations Support Assistant</h3>
+                    <p class="timeline-company">STEAMLabs Africa - STEAMLabs Innovation Academy</p>
+                    <p class="timeline-note">Managed concurrently alongside full-time role at Vantage Africa</p>
+                    <ul class="timeline-list">
+                        <li>Developed business proposals and outreach materials contributing to client acquisition.</li>
+                        <li>Designed and edited visual content to strengthen marketing effectiveness and client communication.</li>
+                        <li>Maintained and optimized CRM records ensuring accurate tracking of leads and pipeline visibility.</li>
+                        <li>Organized and managed client data and documentation improving coordination and efficiency.</li>
+                    </ul>
+                </div></div>
+            </div>
+        </section>
+    </div>
+
+    <section class="section" id="skills">
+        <div class="section-header fade-in"><p class="section-label">What I Bring</p><h2 class="section-title">Technical & Core Skills</h2><div class="section-line"></div></div>
+        <div class="skills-grid">
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-code"></i></div><span class="skill-name">Next.js & React</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-server"></i></div><span class="skill-name">Node.js & REST APIs</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-database"></i></div><span class="skill-name">PostgreSQL & Prisma</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-cube"></i></div><span class="skill-name">3D Data Annotation (Avala)</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-robot"></i></div><span class="skill-name">LLM Integration & AI Workflows</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fab fa-microsoft"></i></div><span class="skill-name">Microsoft Azure (AZ-900)</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fab fa-git-alt"></i></div><span class="skill-name">Git, GitHub & Vercel</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-project-diagram"></i></div><span class="skill-name">Relational Data Modeling</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-chart-line"></i></div><span class="skill-name">Data Analysis & M&E</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-handshake"></i></div><span class="skill-name">Client Acquisition & CRM</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-palette"></i></div><span class="skill-name">UI Design (Figma/Canva)</span></div>
+            <div class="skill-item fade-in"><div class="skill-icon-sm"><i class="fas fa-globe-africa"></i></div><span class="skill-name">Remote Workflow Execution</span></div>
+        </div>
+    </section>
+
+    <section class="section" id="projects">
+        <div class="section-header fade-in"><p class="section-label">What I Build</p><h2 class="section-title">Featured Projects</h2><div class="section-line"></div></div>
+        <div class="projects-cta fade-in">
+            <a href="https://canva.link/3h67va062outhnq" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fas fa-palette"></i> View Graphic Design Portfolio</a>
+        </div>
+        <div class="services-grid">
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3 class="service-title">FinSoko</h3>
+                <p class="service-desc">AI-Powered Loan Screening App. Mobile-first PWA that screens loan applications from informal Kenyan traders, with a three-agent AI workflow and Prisma schema designed around Kenya Data Protection Act principles.</p>
+                <div class="tech-tags"><span class="timeline-type">Next.js</span><span class="timeline-type">Node.js</span><span class="timeline-type">PostgreSQL</span><span class="timeline-type">Prisma</span></div>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener" class="service-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="#" target="_blank" rel="noopener" class="service-link"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fas fa-truck-fast"></i></div>
+                <h3 class="service-title">Reflex</h3>
+                <p class="service-desc">Real-Time Delivery Tracking System. Rapid-prototype app for small Kenyan retailers with JWT authentication, role-based access (Retailer, Dispatcher, Rider) and live Socket.io status updates across dashboards.</p>
+                <div class="tech-tags"><span class="timeline-type">Node.js</span><span class="timeline-type">Express</span><span class="timeline-type">Socket.io</span><span class="timeline-type">JWT</span></div>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener" class="service-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="#" target="_blank" rel="noopener" class="service-link"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fas fa-book-open"></i></div>
+                <h3 class="service-title">Library Management System</h3>
+                <p class="service-desc">Designed the relational database schema and ran migrations with Prisma and a hosted PostgreSQL database. Structured the Node.js backend with an organized API route layout supporting full CRUD operations.</p>
+                <div class="tech-tags"><span class="timeline-type">Prisma</span><span class="timeline-type">PostgreSQL</span><span class="timeline-type">Node.js</span><span class="timeline-type">REST API</span></div>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener" class="service-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="#" target="_blank" rel="noopener" class="service-link"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="education-bg" id="education">
+        <section class="section" style="padding-top:0;padding-bottom:0;">
+            <div class="section-header fade-in"><p class="section-label">Academic Background</p><h2 class="section-title">Education</h2><div class="section-line"></div></div>
+            <div class="education-grid">
+                <div class="education-card fade-in">
+                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3 class="edu-degree">Bachelor of Education (Science) - Chemistry & Physics</h3>
+                    <p class="edu-institution">Kenyatta University</p>
+                    <p class="edu-meta">2021 - 2025</p>
+                    <span class="edu-badge">Second Class Upper Division - KCSE Grade: B+</span>
+                    <br><button class="edu-cert-btn" onclick="openCertModal('Bachelor of Education Certificate', 'cert-bachelors')"><i class="fas fa-certificate"></i> View Certificate</button>
+                </div>
+                <div class="education-card fade-in">
+                    <div class="edu-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="edu-degree">Software Engineering</h3>
+                    <p class="edu-institution">PLP Academy</p>
+                    <p class="edu-meta">Scholarship Recipient</p>
+                    <span class="edu-badge">Final Stage</span>
+                    <br><button class="edu-cert-btn" onclick="openCertModal('Software Engineering - PLP Academy', 'cert-se')"><i class="fas fa-certificate"></i> View Certificate</button>
+                </div>
+                <div class="education-card fade-in">
+                    <div class="edu-icon"><i class="fas fa-school"></i></div>
+                    <h3 class="edu-degree">Kenya Certificate of Secondary Education</h3>
+                    <p class="edu-institution">Secondary School</p>
+                    <p class="edu-meta">Completed</p>
+                    <span class="edu-badge">Grade B+</span>
+                    <br><button class="edu-cert-btn" onclick="openCertModal('KCSE Certificate', 'cert-kcse')"><i class="fas fa-certificate"></i> View Certificate</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="section" id="certifications">
+        <div class="section-header fade-in"><p class="section-label">Continuous Learning</p><h2 class="section-title">Professional Certifications</h2><div class="section-line"></div></div>
+        <div class="certs-grid">
+            <div class="cert-card fade-in" onclick="openCertModal('Certificate in Monitoring and Evaluation', 'cert-me')">
+                <span class="view-badge"><i class="fas fa-eye"></i> View</span>
+                <div class="cert-icon"><i class="fas fa-chart-line"></i></div>
+                <h3 class="cert-title">Certificate in Monitoring and Evaluation</h3>
+                <span class="cert-status">Completed</span>
+            </div>
+            <div class="cert-card fade-in" onclick="openCertModal('Certificate in Project Management', 'cert-pm')">
+                <span class="view-badge"><i class="fas fa-eye"></i> View</span>
+                <div class="cert-icon"><i class="fas fa-tasks"></i></div>
+                <h3 class="cert-title">Certificate in Project Management</h3>
+                <span class="cert-status">Completed</span>
+            </div>
+            <div class="cert-card fade-in" onclick="openCertModal('AI Safari - PLP Academy', 'cert-ai')">
+                <span class="view-badge"><i class="fas fa-eye"></i> View</span>
+                <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                <h3 class="cert-title">AI Safari - PLP Academy</h3>
+            </div>
+            <div class="cert-card fade-in" onclick="openCertModal('Software Engineering - PLP Academy', 'cert-se')">
+                <span class="view-badge"><i class="fas fa-eye"></i> View</span>
+                <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+                <h3 class="cert-title">Software Engineering - PLP Academy</h3>
+            </div>
+            <div class="cert-card fade-in" onclick="openCertModal('Microsoft Azure Fundamentals (AZ-900)', 'cert-az900')">
+                <span class="view-badge"><i class="fas fa-eye"></i> View</span>
+                <div class="cert-icon"><i class="fab fa-microsoft"></i></div>
+                <h3 class="cert-title">Microsoft Azure Fundamentals (AZ-900)</h3>
+                <span class="cert-status">Completed</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="cert-modal" id="certModal">
+        <div class="cert-modal-content">
+            <div class="cert-modal-header"><h3 class="cert-modal-title" id="certModalTitle">Certificate</h3><button class="cert-modal-close" onclick="closeCertModal()"><i class="fas fa-times"></i></button></div>
+            <div class="cert-modal-body" id="certModalBody"></div>
+        </div>
+    </div>
+
+    <div class="achievements-bg" id="key-achievements">
+        <section class="section" style="padding-top:0;padding-bottom:0;">
+            <div class="section-header fade-in"><p class="section-label">Track Record</p><h2 class="section-title">Key Achievements</h2><div class="section-line"></div></div>
+            <div class="achievements-full-grid">
+                <div class="achievement-full-card fade-in"><div class="achievement-full-icon"><i class="fas fa-cube"></i></div><p class="achievement-full-text">Consistently maintained annotation accuracy and throughput on 3D data tasks on the Avala platform.</p></div>
+                <div class="achievement-full-card fade-in"><div class="achievement-full-icon"><i class="fas fa-handshake"></i></div><p class="achievement-full-text">Acquired and onboarded 54+ direct international clients across Liberia, Rwanda, Namibia and Ethiopia; exceeding targets in every cohort.</p></div>
+                <div class="achievement-full-card fade-in"><div class="achievement-full-icon"><i class="fas fa-chart-line"></i></div><p class="achievement-full-text">Generated $30,000+ in training revenue through strategic client acquisition and conversion.</p></div>
+                <div class="achievement-full-card fade-in"><div class="achievement-full-icon"><i class="fas fa-globe-africa"></i></div><p class="achievement-full-text">Delivered 4 international programs across 4 countries with 100% execution rate and zero postponements.</p></div>
+                <div class="achievement-full-card fade-in"><div class="achievement-full-icon"><i class="fas fa-database"></i></div><p class="achievement-full-text">Managed and maintained 5,000+ client and student records with high accuracy using CRM, Google Sheets and Excel.</p></div>
+                <div class="achievement-full-card fade-in"><div class="achievement-full-icon"><i class="fab fa-microsoft"></i></div><p class="achievement-full-text">Passed the Microsoft Azure Fundamentals (AZ-900) certification, demonstrating solid understanding of cloud concepts, Azure architecture and governance.</p></div>
+            </div>
+        </section>
+    </div>
+
+    <div class="performance-bg" id="performance">
+        <section class="section" style="padding-top:0;padding-bottom:0;">
+            <div class="section-header fade-in"><p class="section-label">Results & Metrics</p><h2 class="section-title">Performance Dashboard</h2><div class="section-line"></div></div>
+            <div class="performance-container">
+                <div class="performance-summary fade-in">
+                    <div class="performance-stat-card"><div class="performance-stat-icon"><i class="fas fa-users"></i></div><div class="performance-stat-value">54+</div><div class="performance-stat-label">Total Clients Acquired</div></div>
+                    <div class="performance-stat-card"><div class="performance-stat-icon"><i class="fas fa-dollar-sign"></i></div><div class="performance-stat-value">$30K</div><div class="performance-stat-label">Total Revenue Generated</div></div>
+                    <div class="performance-stat-card"><div class="performance-stat-icon"><i class="fas fa-calendar-check"></i></div><div class="performance-stat-value">4</div><div class="performance-stat-label">Programs Delivered</div></div>
+                    <div class="performance-stat-card"><div class="performance-stat-icon"><i class="fas fa-trophy"></i></div><div class="performance-stat-value">Namibia</div><div class="performance-stat-label">Top Performing Market</div></div>
+                </div>
+                <div class="performance-charts fade-in">
+                    <div class="chart-card"><h3 class="chart-title"><i class="fas fa-users"></i> Participants by Country</h3><div class="chart-wrapper"><canvas id="clientsChart"></canvas></div></div>
+                    <div class="chart-card"><h3 class="chart-title"><i class="fas fa-dollar-sign"></i> Revenue by Program</h3><div class="chart-wrapper"><canvas id="revenueChart"></canvas></div></div>
+                </div>
+                <div class="performance-charts fade-in" style="margin-top:2rem;">
+                    <div class="chart-card"><h3 class="chart-title"><i class="fas fa-bullseye"></i> Target vs Actual Participants</h3><div class="chart-wrapper"><canvas id="targetChart"></canvas></div></div>
+                    <div class="chart-card"><h3 class="chart-title"><i class="fas fa-chart-pie"></i> Revenue Distribution</h3><div class="chart-wrapper"><canvas id="revenuePieChart"></canvas></div></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="languages-bg" id="languages">
+        <section class="section" style="padding-top:0;padding-bottom:0;">
+            <div class="section-header fade-in"><p class="section-label">Communication</p><h2 class="section-title">Languages</h2><div class="section-line"></div></div>
+            <div class="languages-grid">
+                <div class="language-badge fade-in"><div class="language-flag">🇬🇧</div><div class="language-name">English</div><div class="language-level">Fluent</div></div>
+                <div class="language-badge fade-in"><div class="language-flag">🇰🇪</div><div class="language-name">Swahili</div><div class="language-level">Native</div></div>
+            </div>
+        </section>
+    </div>
+
+    <section class="section" id="contact">
+        <div class="section-header fade-in"><p class="section-label">Get In Touch</p><h2 class="section-title">Contact Me</h2><div class="section-line"></div></div>
+        <div class="contact-wrapper">
+            <div class="contact-info fade-in">
+                <div><h3 class="contact-info-title">Let's Work Together</h3><p class="contact-info-text">Have a project in mind, need an AI-integrated web application, or want to discuss business opportunities? I'm always open to new collaborations.</p></div>
+                <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-envelope"></i></div><div><p class="contact-item-label">Email</p><p class="contact-item-value"><a href="mailto:mutungashadrack0909@gmail.com">mutungashadrack0909@gmail.com</a></p></div></div>
+                <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-phone"></i></div><div><p class="contact-item-label">Phone</p><p class="contact-item-value"><a href="tel:+254115729730">+254 115 729 730</a></p></div></div>
+                <div class="contact-item"><div class="contact-item-icon"><i class="fab fa-linkedin-in"></i></div><div><p class="contact-item-label">LinkedIn</p><p class="contact-item-value"><a href="https://linkedin.com/in/shadrack-mutunga-a85988354" target="_blank" rel="noopener noreferrer">linkedin.com/in/shadrack-mutunga</a></p></div></div>
+                <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div><div><p class="contact-item-label">Location</p><p class="contact-item-value">Nairobi, Kenya</p></div></div>
+            </div>
+            <div class="contact-form fade-in" id="contactFormWrapper">
+               <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="John Doe" required></div>
+                        <div class="form-group"><label for="email">Your Email</label><input type="email" id="email" name="email" placeholder="john@example.com" required></div>
+                    </div>
+                    <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Project Inquiry" required></div>
+                    <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell me about your project or opportunity..." required></textarea></div>
+                    <button type="submit" class="btn btn-primary submit-btn" id="submitBtn"><i class="fas fa-paper-plane"></i> Send Message</button>
+                </form>
+                <div class="form-success" id="formSuccess"><i class="fas fa-check-circle"></i><h3>Message Sent!</h3><p>Thank you for reaching out. I'll get back to you soon.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-top">
+                <div class="footer-brand"><a href="#hero" class="nav-logo">SM</a><p>Building scalable applications with Next.js, Node.js and AI.</p></div>
+                <div class="footer-links"><h4>Quick Links</h4><div class="footer-links-grid">
+                    <a href="#hero">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a><a href="#education">Education</a><a href="#performance">Performance</a><a href="#contact">Contact</a>
+                </div></div>
+                <div class="footer-socials-section"><h4>Connect With Me</h4><div class="footer-socials">
+                    <a href="https://linkedin.com/in/shadrack-mutunga-a85988354" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:mutungashadrack0909@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://wa.me/254115729730" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div></div>
+            </div>
+            <div class="footer-bottom"><p class="footer-text">&copy; 2026 Shadrack Mutunga. All rights reserved.</p><a href="#hero" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a></div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254115729730" target="_blank" rel="noopener noreferrer" class="whatsapp-btn" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
