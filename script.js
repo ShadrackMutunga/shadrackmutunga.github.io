@@ -68,10 +68,47 @@ function animateCounter(el, target, prefix='', suffix='') { let cur=0; const inc
 const achObs = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ animateCounter(e.target, parseInt(e.target.dataset.target), e.target.dataset.prefix||'', e.target.dataset.suffix||''); achObs.unobserve(e.target);} }); }, { threshold:0.5 });
 document.querySelectorAll('.achievement-number[data-target]').forEach(el=>achObs.observe(el));
 
-// Performance Charts
+// Performance Charts (Only Target vs Actual and Revenue Distribution)
 function initPerformanceCharts() {
-    new Chart(document.getElementById('targetChart'), { type:'bar', data:{ labels:['Liberia','Rwanda','Namibia','Ethiopia'], datasets:[{label:'Target',data:[10,10,10,10],backgroundColor:'rgba(255,193,7,0.3)',borderColor:'rgba(255,193,7,0.8)',borderWidth:1,borderRadius:6},{label:'Actual',data:[12,10,22,10],backgroundColor:'rgba(29,158,117,0.8)',borderColor:'rgba(29,158,117,1)',borderWidth:1,borderRadius:6}] }, options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{labels:{color:'#b0b8c8',padding:20}}}, scales:{ y:{beginAtZero:true, grid:{color:'rgba(255,255,255,0.05)'}, ticks:{color:'#b0b8c8', stepSize:5}}, x:{grid:{display:false}, ticks:{color:'#b0b8c8'}} }, animation:{duration:2000, easing:'easeOutQuart'} } });
-    new Chart(document.getElementById('revenuePieChart'), { type:'doughnut', data:{ labels:['Leadership Training','Digital Skills','Business Dev Bootcamp','Trade Workshop','CRM & Analytics','AI for Business'], datasets:[{ data:[4500,6200,8900,5400,3200,1800], backgroundColor:['rgba(29,158,117,1)','rgba(29,158,117,0.85)','rgba(29,158,117,0.7)','rgba(29,158,117,0.55)','rgba(29,158,117,0.4)','rgba(29,158,117,0.25)'], borderColor:'#16243A', borderWidth:2 }] }, options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'right', labels:{color:'#b0b8c8',padding:12,font:{size:11}}}, tooltip:{callbacks:{label:function(ctx){const total=ctx.dataset.data.reduce((a,b)=>a+b,0); return ctx.label+': $'+ctx.parsed.toLocaleString()+' ('+((ctx.parsed/total)*100).toFixed(1)+'%)';}}} }, animation:{animateRotate:true, duration:2000, easing:'easeOutQuart'} } });
+    new Chart(document.getElementById('targetChart'), {
+        type: 'bar',
+        data: {
+            labels: ['Liberia', 'Rwanda', 'Namibia', 'Ethiopia'],
+            datasets: [
+                { label: 'Target', data: [10, 10, 10, 10], backgroundColor: 'rgba(255,193,7,0.3)', borderColor: 'rgba(255,193,7,0.8)', borderWidth: 1, borderRadius: 6 },
+                { label: 'Actual', data: [12, 10, 22, 10], backgroundColor: 'rgba(29,158,117,0.8)', borderColor: 'rgba(29,158,117,1)', borderWidth: 1, borderRadius: 6 }
+            ]
+        },
+        options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: { legend: { labels: { color: '#b0b8c8', padding: 20 } } },
+            scales: {
+                y: { beginAtZero: true, grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#b0b8c8', stepSize: 5 } },
+                x: { grid: { display: false }, ticks: { color: '#b0b8c8' } }
+            },
+            animation: { duration: 2000, easing: 'easeOutQuart' }
+        }
+    });
+
+    new Chart(document.getElementById('revenuePieChart'), {
+        type: 'doughnut',
+        data: {
+            labels: ['Leadership Training', 'Digital Skills', 'Business Dev Bootcamp', 'Trade Workshop', 'CRM & Analytics', 'AI for Business'],
+            datasets: [{
+                data: [4500, 6200, 8900, 5400, 3200, 1800],
+                backgroundColor: ['rgba(29,158,117,1)','rgba(29,158,117,0.85)','rgba(29,158,117,0.7)','rgba(29,158,117,0.55)','rgba(29,158,117,0.4)','rgba(29,158,117,0.25)'],
+                borderColor: '#16243A', borderWidth: 2
+            }]
+        },
+        options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: {
+                legend: { position: 'right', labels: { color: '#b0b8c8', padding: 12, font: { size: 11 } } },
+                tooltip: { callbacks: { label: function(ctx) { const total = ctx.dataset.data.reduce((a,b)=>a+b,0); return ctx.label + ': $' + ctx.parsed.toLocaleString() + ' (' + ((ctx.parsed/total)*100).toFixed(1) + '%)'; } } }
+            },
+            animation: { animateRotate: true, duration: 2000, easing: 'easeOutQuart' }
+        }
+    });
 }
 const perfSection = document.getElementById('performance');
 if (perfSection) { const chartObs = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ initPerformanceCharts(); chartObs.unobserve(e.target);} }); }, {threshold:0.2}); chartObs.observe(perfSection); }
