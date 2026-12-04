@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <!-- Gradient matching your website's accent colors -->
+    <linearGradient id="smGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D9E75"/>
+      <stop offset="100%" stop-color="#25c996"/>
+    </linearGradient>
+    <!-- Soft glow effect like Canva -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer circle with gradient -->
+  <circle cx="256" cy="256" r="240" fill="url(#smGradient)" filter="url(#glow)"/>
+
+  <!-- Inner subtle ring for depth -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="6"/>
+
+  <!-- SM initials in white, bold, centered -->
+  <text x="256" y="256" 
+        font-family="Poppins, Arial, sans-serif" 
+        font-size="240" 
+        font-weight="800" 
+        fill="#ffffff" 
+        text-anchor="middle" 
+        dominant-baseline="central">SM</text>
+</svg>
