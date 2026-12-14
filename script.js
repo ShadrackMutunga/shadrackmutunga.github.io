@@ -2,8 +2,8 @@
 // CERTIFICATE IMAGE CONFIGURATION
 // ============================================
 const certificateImages = {
-    'cert-me': { title: 'Certified Monitoring and Evaluation Professional - Vantage Africa & NITA', image: 'certificates/me-cert.jpg', download: '' },
-    'cert-pm': { title: 'Certified Project Management Professional - Vantage Africa & NITA', image: 'certificates/pm-cert.jpg', download: '' },
+    'cert-me': { title: 'Certified Monitoring and Evaluation Professional', image: 'certificates/me-cert.jpg', download: '' },
+    'cert-pm': { title: 'Certified Project Management Professional', image: 'certificates/pm-cert.jpg', download: '' },
     'cert-ai': { title: 'Certified AI Specialist - PLP Academy', image: 'certificates/ai-safari.jpg', download: '' },
     'cert-se': { title: 'Software Engineering - PLP Academy', image: 'certificates/software-engineering.jpg', download: '' },
     'cert-bachelors': { title: 'Bachelor of Education Certificate', image: 'certificates/bachelors.jpg', download: 'certificates/bachelors.pdf' },
